@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepfake Detection | AI Powered</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Deepfake Detection</h1>
+        
+        <div class="input-grid">
+            <div class="input-group">
+                <h2>Image Detection</h2>
+                <input type="file" id="imageInput" accept="image/*">
+                <button onclick="uploadImage()">Analyze Image</button>
+            </div>
+
+            <div class="input-group">
+                <h2>Audio Detection</h2>
+                <input type="file" id="audioInput" accept="audio/*">
+                <button onclick="uploadAudio()">Analyze Audio</button>
+            </div>
+        </div>
+
+        <div id="result">
+            <div style="text-align: center; color: var(--text-dim)">
+                Upload media to begin AI forensic analysis
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+flask==3.0.3
+flask-cors==4.0.1
+numpy==1.26.4
+librosa==0.10.2
+tensorflow==2.16.1
+scikit-learn==1.4.2
+Pillow==12.2.0
